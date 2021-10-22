@@ -13,5 +13,9 @@ Grup Jaume:
 
 Grup Aitor:
 
+- Metodologia de treball: https://docs.google.com/document/d/1fA1SPmGEB_rwvN004Eyz8BW8XRZ5mclwGE-Ak_K0SYg/edit?usp=sharing
+
+- Especificacions: https://docs.google.com/document/d/13csXaLYrNm9BNuX5nVmt_NmuVZCrTcPbZpwyWVEN8Co/edit?usp=sharing
+
 - Valoració hores: https://docs.google.com/spreadsheets/d/1BqqqcVIhkWRtyoYf7JnMyObZ4FfhhLr0RhytekzO4E4/edit?usp=sharing
 
