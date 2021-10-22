@@ -13,5 +13,5 @@ Grup Jaume:
 
 Grup Aitor:
 
--prova
+- Valoració hores: https://docs.google.com/spreadsheets/d/1BqqqcVIhkWRtyoYf7JnMyObZ4FfhhLr0RhytekzO4E4/edit?usp=sharing
 
