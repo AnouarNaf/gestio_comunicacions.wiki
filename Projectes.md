@@ -1,5 +1,11 @@
 Grup Anouar:
 
+- Metodologia de treball
+     https://docs.google.com/document/d/1e9vkRvCvJ55OHcix43kNKG307lIU2m4e3F2EcM0veyc/edit?usp=sharing
+- Especificacions
+     https://docs.google.com/document/d/1CEK2TxhGLP-wBMElWC2RWLPYEgoaHhuk0i0Z7w-SUkc/edit?usp=sharing
+- Valoració hores
+     https://docs.google.com/spreadsheets/d/18dzBQOP8e8oE4saae-6TObpXZiYIfLLJCM9jxFb_XS4/edit?usp=sharing
 
 
 Grup Jaume:
