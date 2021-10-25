@@ -23,5 +23,5 @@ Grup Aitor:
 
 - Especificacions: https://docs.google.com/document/d/13csXaLYrNm9BNuX5nVmt_NmuVZCrTcPbZpwyWVEN8Co/edit?usp=sharing
 
-- Valoració hores: https://docs.google.com/spreadsheets/d/1BqqqcVIhkWRtyoYf7JnMyObZ4FfhhLr0RhytekzO4E4/edit?usp=sharing
+- Valoració hores: https://docs.google.com/spreadsheets/d/1cqdU8Z0VFX3ly-Q8YqR8DWxv5snmnaMiqZzd3jBdroU/edit#gid=510531346
 
