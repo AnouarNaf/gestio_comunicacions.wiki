@@ -25,3 +25,5 @@ Grup Aitor:
 
 - Valoració hores: https://docs.google.com/spreadsheets/d/1cqdU8Z0VFX3ly-Q8YqR8DWxv5snmnaMiqZzd3jBdroU/edit#gid=510531346
 
+- Model Físic: https://docs.google.com/spreadsheets/d/1Elphs3kgtx0fw29wgLAydXEn0S0phLpD67P2VeAvji0/edit#gid=0
+
