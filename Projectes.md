@@ -6,7 +6,8 @@ Grup Anouar:
      https://docs.google.com/document/d/1CEK2TxhGLP-wBMElWC2RWLPYEgoaHhuk0i0Z7w-SUkc/edit?usp=sharing
 - Valoració hores
      https://docs.google.com/spreadsheets/d/18dzBQOP8e8oE4saae-6TObpXZiYIfLLJCM9jxFb_XS4/edit?usp=sharing
-
+- Model Físic:
+     https://docs.google.com/document/d/1vuH03WeD5bcZEcs3ty1It77gQPvOHSYa/edit
 
 Grup Jaume:
 
