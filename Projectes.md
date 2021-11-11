@@ -28,3 +28,5 @@ Grup Aitor:
 
 - Model Físic: https://docs.google.com/spreadsheets/d/1Elphs3kgtx0fw29wgLAydXEn0S0phLpD67P2VeAvji0/edit#gid=0
 
+- Wireframe PC: https://drive.google.com/file/d/1_5vRd-8CVrmsgQt_ianLbjLPI_l2_Uxj/view?usp=sharing
+
