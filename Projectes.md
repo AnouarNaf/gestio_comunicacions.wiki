@@ -30,3 +30,4 @@ Grup Aitor:
 
 - Wireframe PC: https://drive.google.com/file/d/1_5vRd-8CVrmsgQt_ianLbjLPI_l2_Uxj/view?usp=sharing
 
+- Diagrama de Classes: https://app.diagrams.net/#G1gxecrr2mFRpp3oFA1kMv0oAasDBZ55mu
